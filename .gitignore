@@ -14,6 +14,8 @@ moltcities.json
 # Test artifacts
 *.png
 *.jpg
+__pycache__/
+*.py[cod]
 
 # Build
 dist/

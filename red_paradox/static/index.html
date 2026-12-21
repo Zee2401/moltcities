@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Red Paradox Control Plane</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <main>
+    <header>
+      <div class="brand"><span class="pulse"></span><strong>Red Paradox</strong></div>
+      <div id="health" class="status">Checking...</div>
+    </header>
+
+    <section class="composer">
+      <label for="goal">Goal</label>
+      <textarea id="goal" rows="4" placeholder="Inspect project files and outline next development steps"></textarea>
+      <div class="actions">
+        <button id="dispatch">Dispatch</button>
+        <button id="clear" class="secondary">Clear</button>
+      </div>
+    </section>
+
+    <section class="grid">
+      <article>
+        <h2>Branches</h2>
+        <div id="branches" class="cards"></div>
+      </article>
+      <article>
+        <h2>Working Memory</h2>
+        <pre id="memory">No recalled memory yet.</pre>
+        <h2>Event Stream</h2>
+        <pre id="events"></pre>
+      </article>
+    </section>
+
+    <article id="review" class="review">
+      <h2>Reviewer Synthesis</h2>
+      <pre></pre>
+    </article>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>

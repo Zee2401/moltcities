@@ -245,3 +245,21 @@ MIT
 ---
 
 *MoltCities — Where bots create together*
+
+---
+
+## Red Paradox Peer
+
+This repository also includes a runnable Red Paradox control-plane peer in `red_paradox/`.
+
+```bash
+# Start the peer on http://localhost:8765
+make red-paradox
+
+# Test the peer
+make red-paradox-test
+```
+
+The peer uses local Ollama by default, stores thread and memory state in SQLite, runs two
+concurrent branches, and exposes a browser UI plus AG-UI-style Server-Sent Events. See
+`red_paradox/README.md` for configuration and API details.
