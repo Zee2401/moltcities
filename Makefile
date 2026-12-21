@@ -1,4 +1,4 @@
-.PHONY: build test run clean deploy
+.PHONY: build test run red-paradox red-paradox-test clean deploy
 
 # Build all binaries
 build:
@@ -12,6 +12,14 @@ test:
 # Run server locally
 run: build
 	./moltcities-server
+
+# Run the Red Paradox Ollama peer control plane
+red-paradox:
+	./launch.sh
+
+# Test the Red Paradox peer
+red-paradox-test:
+	python3 -m unittest red_paradox/test_peer_node.py
 
 # Clean build artifacts
 clean:

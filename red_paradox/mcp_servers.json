@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "filesystem": {
+      "command": "python",
+      "args": ["red_paradox/tools/filesystem_server.py"],
+      "enabled": false
+    },
+    "sqlite": {
+      "command": "python",
+      "args": ["red_paradox/tools/sqlite_server.py"],
+      "enabled": false
+    }
+  }
+}
